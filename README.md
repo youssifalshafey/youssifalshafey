@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Youssef
+# 👋 Hi, I'm Youssef Elshafey
 
 💻 Aspiring Cybersecurity Engineer  
 🔐 Focused on Python, Security Tools & Ethical Hacking  
@@ -28,6 +28,7 @@ Detects file types using magic bytes and identifies suspicious files.
 - Linux basics
 - Networking fundamentals
 - Cybersecurity concepts
+- Back-End Developer
 
 ---
 
@@ -42,4 +43,7 @@ Detects file types using magic bytes and identifies suspicious files.
 
 ## 📫 Contact
 
-- GitHub: https://github.com/your-username
+- GitHub    : https://github.com/youssifalshafey
+- linked-in : www.linkedin.com/in/youssef-elshafey-a080582b3
+- Facebook  : Youssif Alshafey
+
